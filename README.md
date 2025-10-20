@@ -66,6 +66,8 @@ git push
 ### Task Creation
 ![Task creation](screenshots/PUT.png)
 
+![Task list](screenshots/DEL.png)
+
 
 
 
