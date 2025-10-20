@@ -58,6 +58,15 @@ git commit -m "Add README and screenshots"
 
 git push
 
+## Screenshots
+
+### Task List
+![Task list](screenshots/GET.png)
+
+### Task Creation
+![Task creation](screenshots/PUT.png)
+
+
 
 
 
